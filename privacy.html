@@ -30,7 +30,7 @@
 <main>
   <div class="brand">FOREVER</div>
   <h1>Privacy Policy</h1>
-  <div class="eff">Effective October 9, 2026</div>
+  <div class="eff">Effective December 11, 2026</div>
 
   <div class="summary">
     <p><b>The short version.</b> FOREVER stores the training, nutrition and body data you enter so the app can coach you. We don't sell it, we don't use it for ads, and nobody else sees it unless you connect a coach. You can download all of it or delete all of it from inside the app at any time.</p>
@@ -43,10 +43,14 @@
   <ul>
     <li><b>Account:</b> your email address, a password, and (if you add them) your name and a profile photo. Passwords are handled by our authentication provider and stored only in hashed form — we never see them.</li>
     <li><b>What you log:</b> workouts (exercises, weights, reps, effort ratings), training settings and program, food and macros, body weight, tape measurements, sleep, soreness and recovery ratings, steps and cardio, and the goals and diet phase you choose.</li>
+    <li><b>Health and recovery details you choose to add:</b> daily readiness answers (energy, sleep quality, mood, stress, hunger, sex drive), resting heart rate, blood pressure, bloodwork results, supplements, sweat-test results, and answers to post-show check-ins about mood, body image and eating.</li>
+    <li><b>Period question (optional):</b> at the end of a long diet, women are asked one yes/no question: whether their period has stopped or become irregular. We store only the answer and the date. You can skip it.</li>
+    <li><b>Show prep (optional):</b> your show or target date, division, posing practice and peak-week logs.</li>
+    <li><b>Team feed posts</b> you choose to share, and reactions.</li>
+    <li><b>Billing:</b> if you buy a plan, your subscription status and plan. Card details go straight to Stripe; we never see or store your card number.</li>
+    <li><b>Waitlist:</b> if you join the waitlist, your name, email and anything you write in the form.</li>
     <li><b>Progress photos</b> you choose to upload. They are stored privately and shown only through short-lived links.</li>
     <li><b>Reminders (optional):</b> if you turn on reminders, your device's push address, your time zone and your reminder settings are stored so we can send notifications. They're deleted when you turn reminders off.</li>
-    <li><b>Subscription (if you subscribe):</b> your plan, its price, status and renewal date, and a reference to your customer record at Stripe. Your card details are entered on Stripe's secure page and stay with Stripe; we never see or store your full card number.</li>
-    <li><b>Waitlist (if you request an invite on our website):</b> your email, the first name and notes you type, whether you lift or coach (and roughly how many clients), and which site sent you to us. We use it only to send your invite and won't add you to marketing lists. Email us to be removed at any time.</li>
     <li><b>Error reports:</b> if the app crashes or you tap "Report a bug", we receive technical details (device and browser type, what went wrong) tagged with your account ID and email so we can fix it.</li>
   </ul>
   <p>We don't collect your location, contacts, or anything from other apps. If you use FOREVER without an account ("this device only"), your data stays in your browser on that device and never reaches us.</p>
@@ -64,18 +68,19 @@
   <ul>
     <li><b>Supabase</b> — database, file storage for photos, and sign-in (servers in the United States).</li>
     <li><b>Sentry</b> — error and crash reporting.</li>
+    <li><b>Stripe</b> — payments and subscriptions. Stripe receives your email and payment details under its own privacy policy.</li>
     <li><b>Resend</b> — sends account emails such as password resets.</li>
-    <li><b>Stripe</b> — processes subscription payments. When you subscribe, Stripe receives your email address and the payment details you enter, and handles your card, receipts and cancellations under its own <a href="https://stripe.com/privacy" target="_blank" rel="noopener">privacy policy</a>. Stripe tells us whether your subscription is active, which plan you're on and when it renews.</li>
     <li><b>Open Food Facts</b> — when you search for a food or scan a barcode, the search words or barcode number are sent to this free public food database. Nothing that identifies you is included.</li>
     <li><b>Google (Gemini AI)</b> — only when you use AI food logging: the meal photo or description you choose to send is processed by Google's Gemini AI to estimate calories and macros. Nothing else about you is sent. On the free tier Google may use what's sent to improve its products, so don't use AI logging for photos with people or anything private in them. When we move to a paid AI provider this line will be updated.</li>
     <li><b>Google Fonts, our app host (GitHub Pages) and the code libraries we load (jsDelivr, unpkg)</b> — deliver the app's files, fonts and the barcode scanner, which means they see your IP address like any website.</li>
   </ul>
-  <p><b>Coaches.</b> If you choose to connect to a coach using their code, that coach can <b>view</b> everything you log in FOREVER — workouts, nutrition, weight, measurements, sleep, soreness and check-ins, steps and cardio, your profile (age, sex, height), your email address, your progress photos, and the form-check videos and voice notes you send them. If your coach runs a challenge, the other clients in it see your username and your challenge total. They can also <b>change your plan</b>: your workout program, your diet phase and maintenance calories, and they can send you notes. They cannot change or delete anything you've logged (workouts, food, weight, measurements, photos). You can disconnect at any time from the menu, and their access ends immediately.</p>
+  <p><b>Coaches.</b> If you choose to connect to a coach using their code, that coach can <b>view</b> everything you log in FOREVER — workouts, nutrition, weight, measurements, sleep, soreness and check-ins, steps and cardio, readiness answers, health markers, supplements, show-prep logs, under-fuelling warning signs (including your answer to the period question), your profile (age, sex, height), your email address, your progress photos, and the form-check videos and voice notes you send them. If your coach runs a challenge, the other clients in it see your username and your challenge total. Posts you share to your coach's team feed are visible to your coach and their other clients. They can also <b>change your plan</b>: your workout program, your diet phase and maintenance calories, and they can send you notes. They cannot change or delete anything you've logged (workouts, food, weight, measurements, photos). You can disconnect at any time from the menu, and their access ends immediately.</p>
   <p>We may disclose information if required by law, or to protect someone's safety.</p>
 
   <h2>Health information</h2>
-  <p>Body weight, measurements, photos, sleep, soreness and nutrition can be sensitive. We treat all of it as private: it's only used to provide the app to you (and your coach, if you connect one), and it's protected as described below. By entering it you consent to us storing and processing it for that purpose; you can withdraw that consent at any time by deleting your data.</p>
-  <p>FOREVER gives general training and nutrition guidance. It is not medical advice. Talk to a doctor before starting a new training or diet plan, especially if you have a medical condition, are pregnant, or have a history of disordered eating.</p>
+  <p>Body weight, measurements, photos, sleep, soreness and nutrition can be sensitive, and your answer to the period question, blood pressure, bloodwork, mood and eating check-ins are especially so. We treat all of it as private: it's only used to provide the app to you (and your coach, if you connect one), and it's protected as described below. By entering it you consent to us storing and processing it for that purpose; you can withdraw that consent at any time by deleting your data.</p>
+  <p><b>The period question</b> is optional and used only to flag a common sign of under-eating. Its answer is never shared with anyone other than a coach you have connected, and we don't sell it or disclose it to anyone else unless the law requires it. FOREVER no longer offers cycle tracking, and cycle data saved by earlier versions is being deleted.</p>
+  <p>FOREVER gives general training and nutrition guidance. It is not medical advice. Health markers, supplement suggestions and warning signs in the app are for information only and don't diagnose or treat anything; talk to your doctor about your results. Talk to a doctor before starting a new training or diet plan, especially if you have a medical condition, are pregnant, or have a history of disordered eating.</p>
 
   <h2>How it's protected</h2>
   <ul>
@@ -92,7 +97,7 @@
     <li><b>Delete it:</b> Menu → Delete all my data permanently erases your logs, settings, photos and coach connection. To also remove your login, email us and we'll do it within 30 days.</li>
     <li><b>Disconnect a coach</b> at any time from the menu.</li>
   </ul>
-  <p>Depending on where you live (for example California or Washington State), you may have additional rights to know, access, delete or correct your data, or to withdraw consent. Email us and we'll respond within the time the law requires. We won't treat you differently for using these rights.</p>
+  <p>Depending on where you live (for example California, or Washington State and Nevada under their consumer health data laws), you may have additional rights to know, access, delete or correct your data, or to withdraw consent. Email us and we'll respond within the time the law requires. We won't treat you differently for using these rights.</p>
 
   <h2>How long we keep it</h2>
   <p>We keep your data while your account exists so your history and trends keep working. When you delete your data it is removed from our live systems right away; our providers may keep encrypted backups for a short period before they're overwritten.</p>
